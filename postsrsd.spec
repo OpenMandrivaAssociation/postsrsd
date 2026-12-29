@@ -1,5 +1,5 @@
 Name:		postsrsd
-Version:	2.4.1
+Version:	2.4.2
 Release:	1
 Source0:	https://github.com/roehling/postsrsd/archive/%{version}/%{name}-%{version}.tar.gz
 Summary:	Postfix sender rewriting scheme daemon
